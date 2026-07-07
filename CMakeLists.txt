@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.12)
+project(AOA_PROJECT CXX)
+set(CMAKE_CXX_STANDARD 17)
+find_package(UHD 4.9.0 REQUIRED)
+add_executable(aoa_estimate aoa_estimate.cpp)
+target_link_libraries(aoa_estimate PUBLIC ${UHD_LIBRARIES})
+target_include_directories(aoa_estimate PUBLIC ${UHD_INCLUDE_DIRS})

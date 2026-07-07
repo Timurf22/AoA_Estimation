@@ -1,0 +1,3 @@
+/home/timur/aoa_estimate/build/CMakeFiles/aoa_estimate.dir
+/home/timur/aoa_estimate/build/CMakeFiles/edit_cache.dir
+/home/timur/aoa_estimate/build/CMakeFiles/rebuild_cache.dir

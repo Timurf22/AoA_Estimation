@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/timur/aoa_estimate/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
